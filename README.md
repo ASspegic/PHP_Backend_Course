@@ -18,7 +18,7 @@ This repository documents my learning journey in PHP and backend development, fr
 
 | Task | Topic | Status |
 |---|---|---|
-| 01 | Configuring Laragon for PHP | In progress |
+| 01 | Configuring Laragon for PHP | Completed |
 | 02 | Coming soon | Pending |
 
 ## Repository Structure
