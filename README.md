@@ -6,6 +6,7 @@ This repository documents my learning journey in PHP and backend development, fr
 
 ## Technologies & Tools
 
+- **Nginx** – Web server.
 - **PHP** – Server-side programming language.
 - **Laragon** – Local development environment.
 - **Apache** – Web server.
@@ -19,7 +20,7 @@ This repository documents my learning journey in PHP and backend development, fr
 | Task | Topic | Status |
 |---|---|---|
 | 01 | Configuring Laragon for PHP | Completed |
-| 02 | Coming soon | Pending |
+| 02 | Creating a Multi-Page Website | Completed |
 
 ## Repository Structure
 
@@ -30,9 +31,25 @@ PHP_Backend_Course/
 ├── .gitignore
 │
 ├── Task01_Laragon_Setup/
-│   └── README.md
+│   ├── README.md
+│   ├── index.php
+│   └── localhost-result.png
 │
-└── ...
+├── Task02_Multi_Page_Website/
+│   ├── README.md
+│   ├── public/
+│   │   ├── index.php
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   └── images/
+│   │       ├── desperado.jpg
+│   │       └── BULLY.jpg
+│   └── views/
+│       ├── main.php
+│       ├── desperado.php
+│       └── bully.php
+│
+└── Task03/
 ```
 
 ## How to Use This Repository
