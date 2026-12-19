@@ -20,7 +20,7 @@ This repository documents my learning journey in PHP and backend development, fr
 | Task | Topic | Status |
 |---|---|---|
 | 01 | Configuring Laragon for PHP | Completed |
-| 02 | Creating a Multi-Page Website | Completed |
+| 02 | Multi-Page Website (Part 1 - Part 2) | Completed |
 
 ## Repository Structure
 
@@ -35,21 +35,23 @@ PHP_Backend_Course/
 │   ├── index.php
 │   └── localhost-result.png
 │
-├── Task02_Multi_Page_Website/
-│   ├── README.md
-│   ├── public/
-│   │   ├── index.php
-│   │   ├── css/
-│   │   │   └── style.css
-│   │   └── images/
-│   │       ├── desperado.jpg
-│   │       └── BULLY.jpg
-│   └── views/
-│       ├── main.php
-│       ├── desperado.php
-│       └── bully.php
-│
-└── Task03/
+└── Task02_Multi_Page_Website/
+    ├── README.md
+    ├── public/
+    │   ├── index.php
+    │   ├── css/
+    │   │   └── style.css
+    │   └── images/
+    │       ├── desperado.jpg
+    │       └── BULLY.jpg
+    └── views/
+        ├── main.php
+        ├── desperado.php
+        ├── desperado_image.php
+        ├── desperado_info.php
+        ├── bully.php
+        ├── bully_image.php
+        └── bully_info.php
 ```
 
 ## How to Use This Repository

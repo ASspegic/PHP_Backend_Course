@@ -11,6 +11,8 @@ Create a simple multi-page website using PHP and Nginx, with a chosen theme and 
 - Visual Studio Code
 
 ## Completed Work
+
+### Part 1 — Multi-Page Website
 - Installed and configured Nginx 1.22.0 through Laragon.
 - Configured the Nginx document root to use the project's `public` directory.
 - Modified the Nginx configuration template to enable URL routing and disable directory listing.
@@ -27,6 +29,16 @@ Create a simple multi-page website using PHP and Nginx, with a chosen theme and 
 - Added album cover images and descriptions.
 - Styled the album pages using custom CSS and Flexbox.
 - Tested the website routes and verified that the views directory cannot be accessed directly.
+
+### Part 2 — Additional Pages and Navigation
+- Created separate pages for album pictures and descriptions.
+- Separated picture and description content into individual PHP files.
+- Used `require` statements to load the appropriate content based on the requested URL.
+- Added Picture and Description navigation links to both album pages.
+- Used `preg_match()` to handle additional URL paths.
+- Added links to all four additional pages on the homepage.
+- Implemented dynamic active navigation states using PHP and Bootstrap nav-pills.
+- Tested all additional routes and verified that the correct navigation item is highlighted.
 
 ## Result
 Successfully created and tested a multi-page music albums website.

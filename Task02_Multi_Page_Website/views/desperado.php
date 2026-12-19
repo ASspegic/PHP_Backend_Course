@@ -1,15 +1,31 @@
-<div class="album-container">
-    <div class="album-image">
-        <img src="/images/desperado.jpg" alt="">
+<?php
+/** @var string $url */
+$is_image = $url == "/desperado/image";
+$is_info = $url == "/desperado/info";
+?>
 
-    </div>
-    <div class="album-info">
-        <h1>Desperado</h1>
-        <p>
-        Desperado is an album by Moroccan rapper Stormy. It combines modern rap sounds
-        with his own style and reflects his place in the Moroccan hip-hop scene.
-        </p>
-        <p class="album-artist">Artist: Stormy</p>
-        
-    </div>
+<h1>Desperado</h1>
+
+<ul class="nav nav-pills">
+    <li class="nav-item">
+        <a class="nav-link <?= $is_image ? "active" : "" ?>" href="/desperado/image">
+            Picture
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link <?= $is_info ? "active" : "" ?>" href="/desperado/info">
+            Description
+        </a>
+    </li>
+</ul>
+
+<div class="album-container">
+    <?php
+    if ($is_image) {
+        require "desperado_image.php";
+    } elseif ($is_info) {
+        require "desperado_info.php";
+    }
+    ?>
 </div>

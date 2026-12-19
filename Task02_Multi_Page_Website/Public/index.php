@@ -40,9 +40,9 @@
 
         if ($url == "/") {
             require "../views/main.php";
-        } elseif ($url == "/desperado") {
+        } elseif (preg_match("#^/desperado#", $url)) {
             require "../views/desperado.php";
-        } elseif ($url == "/bully") {
+        } elseif (preg_match("#^/bully#", $url)) {
             require "../views/bully.php";
         }
         ?>

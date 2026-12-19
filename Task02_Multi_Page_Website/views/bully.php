@@ -1,16 +1,31 @@
+<?php
+/** @var string $url */
+$is_image = $url == "/bully/image";
+$is_info = $url == "/bully/info";
+?>
+
+<h1>BULLY</h1>
+
+<ul class="nav nav-pills">
+    <li class="nav-item">
+        <a class="nav-link <?= $is_image ? "active" : "" ?>" href="/bully/image">
+            Picture
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link <?= $is_info ? "active" : "" ?>" href="/bully/info">
+            Description
+        </a>
+    </li>
+</ul>
+
 <div class="album-container">
-    <div class="album-image">
-        <img src="/images/BULLY.jpg" alt="">
-        
-    </div>
-
-    <div class="album-info">
-        <h1>BULLY</h1>
-        <p>
-            BULLY is an album by Ye, exploring his musical identity
-            through a mix of hip-hop sounds and experimental production.
-        </p>
-
-        <p class="album-artist">Artist: Ye</p>
-    </div>
+    <?php
+    if ($is_image) {
+        require "bully_image.php";
+    } elseif ($is_info) {
+        require "bully_info.php";
+    }
+    ?>
 </div>
