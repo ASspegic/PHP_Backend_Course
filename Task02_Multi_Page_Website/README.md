@@ -33,13 +33,13 @@ Successfully created and tested a multi-page music albums website.
 
 ## Screenshots
 ### Homepage
-![Homepage](screenshots\homepage.jpg)
+![Homepage](screenshots/homepage.jpg)
 
 ### Desperado
-![Desperado](screenshots\desperadotst.jpg)
+![Desperado](screenshots/desperadotst.jpg)
 
 ### BULLY
-![BULLY](screenshots\bullytst.jpg)
+![BULLY](screenshots/bullytst.jpg)
 
 ### Direct access to private views
 
