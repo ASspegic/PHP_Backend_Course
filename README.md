@@ -8,6 +8,8 @@ This repository documents my learning journey in PHP and backend development, fr
 
 - **Nginx** – Web server.
 - **PHP** – Server-side programming language.
+- **Composer** – PHP dependency manager.
+- **Twig** – Template engine for PHP.
 - **Laragon** – Local development environment.
 - **Apache** – Web server.
 - **MySQL** – Database management system.
@@ -21,6 +23,7 @@ This repository documents my learning journey in PHP and backend development, fr
 |---|---|---|
 | 01 | Configuring Laragon for PHP | Completed |
 | 02 | Multi-Page Website (Part 1 - Part 2) | Completed |
+| 04 | Twig Template Engine | Completed |
 
 ## Repository Structure
 
@@ -35,23 +38,36 @@ PHP_Backend_Course/
 │   ├── index.php
 │   └── localhost-result.png
 │
-└── Task02_Multi_Page_Website/
-    ├── README.md
+├── Task02_Multi_Page_Website/
+│   ├── README.md
+│   ├── public/
+│   │   ├── index.php
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   └── images/
+│   │       ├── desperado.jpg
+│   │       └── BULLY.jpg
+│   └── views/
+│       ├── main.php
+│       ├── desperado.php
+│       ├── desperado_image.php
+│       ├── desperado_info.php
+│       ├── bully.php
+│       ├── bully_image.php
+│       └── bully_info.php
+│
+└── Task04_Twig_Template_Engine/
+    ├── composer.json
+    ├── composer.lock
     ├── public/
     │   ├── index.php
-    │   ├── css/
-    │   │   └── style.css
     │   └── images/
     │       ├── desperado.jpg
     │       └── BULLY.jpg
     └── views/
-        ├── main.php
-        ├── desperado.php
-        ├── desperado_image.php
-        ├── desperado_info.php
-        ├── bully.php
-        ├── bully_image.php
-        └── bully_info.php
+        ├── __layout.twig
+        ├── main.twig
+        └── base_image.twig
 ```
 
 ## How to Use This Repository
