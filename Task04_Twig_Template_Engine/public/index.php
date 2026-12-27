@@ -15,18 +15,25 @@ $twig = new \Twig\Environment($loader);
 
 $url = $_SERVER["REQUEST_URI"];
 
-$url = $_SERVER["REQUEST_URI"];
-
-$title = "";
-$template = "";
-$image = "";
-
-$url = $_SERVER["REQUEST_URI"];
-
 $title = "";
 $template = "";
 
 $context = [];
+
+$menu = [
+    [
+        "title" => "Home",
+        "url" => "/",
+    ],
+    [
+        "title" => "Desperado",
+        "url" => "/desperado",
+    ],
+    [
+        "title" => "BULLY",
+        "url" => "/bully",
+    ]
+];
 
 if ($url == "/") {
     $title = "Home";
@@ -46,5 +53,6 @@ if ($url == "/") {
 }
 
 $context["title"] = $title;
+$context["menu"] = $menu;
 
 echo $twig->render($template, $context);
