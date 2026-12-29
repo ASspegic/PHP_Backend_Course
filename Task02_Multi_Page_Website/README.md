@@ -56,6 +56,52 @@ Create a simple multi-page website using PHP and Nginx, with a chosen theme and 
 - Moved page rendering to Twig while keeping PHP responsible for routing and passing data to templates.
 - Tested all routes and verified that the Twig implementation works correctly.
 
+## Part 4 — Creating Controllers
+
+In this part, the website was refactored to use controllers instead of handling all routing and page rendering directly inside `index.php`.
+
+### What I Learned
+
+- **Base Controller:** Created a base controller class to define common controller functionality.
+- **Twig Base Controller:** Created a controller that handles Twig template rendering and provides shared context variables.
+- **Controller Inheritance:** Used inheritance to avoid repeating code between related controllers.
+- **Page Controllers:** Created separate controllers for the homepage, Desperado album, and BULLY album.
+- **Image and Information Controllers:** Created specialized controllers for each album's image and information pages.
+- **404 Controller:** Implemented a controller for handling pages that do not exist.
+- **Routing:** Updated `index.php` to select and execute the appropriate controller based on the requested URL.
+
+### Project Structure
+
+```text
+controllers/
+├── BaseController.php
+├── TwigBaseController.php
+├── MainController.php
+├── DesperadoController.php
+├── DesperadoImageController.php
+├── DesperadoInfoController.php
+├── BullyController.php
+├── BullyImageController.php
+├── BullyInfoController.php
+└── Controller404.php
+
+templates/
+└── 404.twig
+```
+
+### Testing
+
+Tested all website routes successfully:
+
+- Homepage
+- Desperado page, image, and information
+- BULLY page, image, and information
+- 404 error page
+
+Verified that invalid URLs return the correct HTTP status code: `404 Not Found`.
+
+**Status: Completed**
+
 ## Result
 Successfully developed and tested a multi-page music albums website using PHP, Nginx, Composer, and Twig. The project includes dynamic routing, reusable templates, template inheritance, and dynamic navigation.
 

@@ -22,7 +22,7 @@ This repository documents my learning journey in PHP and backend development, fr
 | Task | Topic | Status |
 |---|---|---|
 | 01 | Configuring Laragon for PHP | Completed |
-| 02 | Multi-Page Website (Part 1 - Part 2) | Completed |
+| 02 | Multi-Page Website (Parts 1–4) | Completed |
 | 04 | Twig Template Engine | Completed |
 | 05 | If Statements and Multilevel Inheritance in Twig | Completed |
 
