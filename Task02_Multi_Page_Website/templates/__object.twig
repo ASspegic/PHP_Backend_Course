@@ -1,0 +1,27 @@
+
+{% extends "__layout.twig" %}
+
+{% block content %}
+
+<h1>{{ title }}</h1>
+
+<ul class="nav nav-pills">
+    <li class="nav-item">
+        <a class="nav-link {{ is_image ? 'active' : '' }}" href="{{ image_url }}">
+            Picture
+        </a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link {{ is_info ? 'active' : '' }}" href="{{ info_url }}">
+            Description
+        </a>
+    </li>
+</ul>
+
+<div class="album-container">
+    {% block objectContent %}
+    {% endblock %}
+</div>
+
+{% endblock %}

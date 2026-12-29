@@ -40,8 +40,24 @@ Create a simple multi-page website using PHP and Nginx, with a chosen theme and 
 - Implemented dynamic active navigation states using PHP and Bootstrap nav-pills.
 - Tested all additional routes and verified that the correct navigation item is highlighted.
 
+### Part 3 — Rewriting the Website Using Twig
+- Installed Twig using Composer.
+- Configured the Twig environment and template loader.
+- Rewrote the existing website to use Twig templates.
+- Created a general layout template (__layout.twig).
+- Created a main page template (main.twig) inheriting from the general layout.
+- Created an object page template (__object.twig) inheriting from the general layout.
+- Implemented multi-level template inheritance for album pages.
+- Created an image template (image.twig) inheriting from the object template.
+- Created separate information templates for Desperado and BULLY.
+- Used Twig for loops to display album links on the homepage.
+- Used a Twig loop to generate navigation menu items dynamically.
+- Implemented conditional expressions for active navigation states.
+- Moved page rendering to Twig while keeping PHP responsible for routing and passing data to templates.
+- Tested all routes and verified that the Twig implementation works correctly.
+
 ## Result
-Successfully created and tested a multi-page music albums website.
+Successfully developed and tested a multi-page music albums website using PHP, Nginx, Composer, and Twig. The project includes dynamic routing, reusable templates, template inheritance, and dynamic navigation.
 
 ## Screenshots
 ### Homepage
